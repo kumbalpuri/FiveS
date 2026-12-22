@@ -1,0 +1,6 @@
+{
+  "name": "ShopFloor 5S Command & Visual Audit",
+  "description": "Mobile-first automotive plant 5S, safety, and ESD visual audit cockpit with live watermarked camera verification, Gemba Plant Head overrides, and closed-loop CAPA tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+/* 5S Central Bright Industrial Theme (Exact match to attached reference layouts) */
+:root {
+  --bg-main: #f3f5f8;
+  --bg-panel: #ffffff;
+  --bg-card: #f8fafc;
+  --bg-input: #ffffff;
+  --border: #d5dce4;
+  --border-strong: #94a3b8;
+  --text-main: #1e293b;
+  --text-muted: #5b6878;
+  --blue: #2b6cb0;
+  --blue-accent: #2563eb;
+  --blue-soft: #eef5ff;
+  --navy: #2d4a7c;
+  --cyan: #0284c7;
+  --green: #22a01d;
+  --green-bright: #2ea812;
+  --amber: #e89611;
+  --orange: #e06b1a;
+  --red: #d93829;
+  --purple: #7c3aed;
+  --row-hover: #eef5ff;
+  --tbl-head: #e8edf3;
+  --sun-bg: #fef9c3;
+  --sidebar-bg: #2f353d;
+  --sidebar-hover: #3b434d;
+  --sidebar-text: #dce3ec;
+  --topbar-bg: #36558f;
+}
+
+/* Optional High-Contrast Dark Mode */
+body.dark-mode {
+  --bg-main: #060b14;
+  --bg-panel: #0f172a;
+  --bg-card: #141f35;
+  --bg-input: #09101d;
+  --border: #1e293b;
+  --border-strong: #334155;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --blue: #3b82f6;
+  --blue-accent: #3b82f6;
+  --blue-soft: rgba(37, 99, 235, 0.14);
+  --navy: #17365d;
+  --cyan: #06b6d4;
+  --green: #16a34a;
+  --green-bright: #22c55e;
+  --amber: #f59e0b;
+  --orange: #ea580c;
+  --red: #ef4444;
+  --purple: #8b5cf6;
+  --row-hover: rgba(59, 130, 246, 0.12);
+  --tbl-head: #111c30;
+  --sun-bg: rgba(234, 179, 8, 0.14);
+  --sidebar-bg: #0b1220;
+  --sidebar-hover: #172033;
+  --sidebar-text: #cbd5e1;
+  --topbar-bg: #1e3a6d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.grad-primary {
+  background: linear-gradient(135deg, #2d4a7c, #2563eb);
+  color: #ffffff;
+}
+
+.grad-primary-bar {
+  background: var(--topbar-bg);
+  color: #ffffff;
+}
+
+.grad-green {
+  background: linear-gradient(135deg, #1b7f18, #22a01d);
+  color: #ffffff;
+}
+
+.mis-panel {
+  background-color: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.mis-panel-header {
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+.mis-input {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  border-radius: 4px;
+}
+
+.mis-input:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: -1px;
+}
+
+.mis-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.mis-table th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background-color: var(--tbl-head);
+  color: var(--text-main);
+  border-bottom: 2px solid var(--border);
+  border-right: 1px solid var(--border);
+  padding: 6px 8px;
+  font-size: 9.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.mis-table th:last-child,
+.mis-table td:last-child {
+  border-right: none;
+}
+
+.mis-table td {
+  padding: 5.5px 8px;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.mis-table tbody tr:hover {
+  background-color: var(--row-hover);
+}
+
+.mis-table tfoot td {
+  position: sticky;
+  bottom: 0;
+  background-color: var(--tbl-head);
+  border-top: 2px solid var(--border);
+  font-weight: 800;
+  padding: 6px 8px;
+}
+
+.mis-modal-backdrop {
+  background-color: rgba(15, 23, 42, 0.68);
+  backdrop-filter: blur(2px);
+}
+
+.mis-modal {
+  background-color: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.35);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+@keyframes alertPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(217, 56, 41, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(217, 56, 41, 0);
+  }
+}
+
+.esd-alert-pulse {
+  animation: alertPulse 2s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .esd-alert-pulse {
+    animation: none;
+  }
+}
